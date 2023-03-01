@@ -3,4 +3,4 @@ Welcome to the ID2216-Developing-Mobile-Applications wiki!
 UML diagram
 
 <p align="center"> 
-<a > <img src="https://github.com/HenningWigforss/II1302/blob/main/icons/Arbetstavla%20grupp%2014%20-%20Konceptmodell.png" alt="Konceptmodell" width="900" height="500"/> </a> </p>
+<a > <img src="https://github.com/MurtadhaAlobaidi/ID2216-Developing-Mobile-Applications/blob/main/icons/UML%20diagram.png" alt="UML diagram" width="900" height="500"/> </a> </p>
